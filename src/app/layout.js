@@ -28,6 +28,7 @@ export const metadata = {
   },
   description:
     `Tømrer og bygningskonstruktør for private boligejere i ${site.area}. Gratis besøg og tilbud, én fast kontakt og svar inden for 24 timer.`,
+  robots: { index: false, follow: false },
 };
 
 export const revalidate = 60;
