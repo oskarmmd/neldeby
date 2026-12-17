@@ -1,0 +1,197 @@
+:root {
+  --navy-950: #07182a;
+  --navy-800: #0f3a5c;
+  --navy-300: #8fb4cd;
+  --navy-100: #d3e2ec;
+  --navy-050: #eaf1f6;
+
+  --orange-800: #a85a1e;
+  --orange-700: #c86e28;
+  --orange-600: #ef8831;
+  --orange-100: #fbe4cd;
+
+  --canvas-050: #f8f4ec;
+  --white: #ffffff;
+
+  --concrete-900: #2b2925;
+  --concrete-700: #4c4943;
+  --concrete-500: #78746c;
+  --concrete-300: #c4bfb6;
+  --concrete-200: #e0dcd4;
+
+  --error: var(--error);
+
+  --text-strong: var(--navy-800);
+  --text-body: var(--concrete-900);
+  --text-accent: var(--orange-800);
+  --text-link: var(--navy-800);
+  --text-link-hover: var(--orange-700);
+
+  --line-hairline: var(--concrete-200);
+  --line-default: var(--concrete-300);
+  --line-inverse: rgba(255, 255, 255, 0.18);
+
+  --action-primary: var(--orange-600);
+  --action-primary-hover: var(--orange-700);
+  --action-primary-text: var(--navy-950);
+  --focus-ring: var(--orange-800);
+
+  --font-display: var(--font-archivo), "Helvetica Neue", Arial, sans-serif;
+  --font-body: var(--font-archivo), "Helvetica Neue", Arial, sans-serif;
+  --font-mono: var(--font-dm-mono), ui-monospace, Menlo, monospace;
+
+  --type-display: 800 clamp(44px, 5.6vw, 80px) / 0.95 var(--font-display);
+  --type-h1: 800 clamp(36px, 5vw, 56px) / 1.02 var(--font-display);
+  --type-h2: 800 clamp(28px, 3.4vw, 44px) / 1.08 var(--font-display);
+  --type-h2-s: 800 clamp(22px, 2.4vw, 30px) / 1.15 var(--font-display);
+  --type-h3: 800 20px / 1.25 var(--font-display);
+  --type-body-l: 400 19px / 1.65 var(--font-body);
+  --type-body: 400 16px / 1.5 var(--font-body);
+  --type-body-s: 400 14px / 1.5 var(--font-body);
+  --type-label: 500 12px / 1.2 var(--font-mono);
+  --tracking-label: 0.14em;
+
+  --container: 1240px;
+  --section-y: 96px;
+  --pad-x: clamp(20px, 5vw, 32px);
+  --pad-y: clamp(48px, 8vw, var(--section-y));
+
+  --radius-1: 2px;
+  --radius-2: 4px;
+  --radius-3: 6px;
+  --shadow-2: 0 2px 0 rgba(21, 20, 18, 0.05), 0 6px 16px rgba(21, 20, 18, 0.1);
+  --gradient-protect: linear-gradient(to top, rgba(7, 24, 42, 0.85) 0%, rgba(7, 24, 42, 0.55) 40%, rgba(7, 24, 42, 0) 100%);
+
+  --ease: cubic-bezier(0.2, 0.6, 0.2, 1);
+  --dur-fast: 140ms;
+  --dur-base: 200ms;
+
+  --header-h-mobile: 73px;
+  --bar-h-mobile: 85px;
+  --notice-h: 0px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-base: 0ms;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font: var(--type-body);
+  color: var(--text-body);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--text-strong);
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+a {
+  color: var(--text-link);
+  text-decoration: none;
+  transition: color var(--dur-fast) var(--ease);
+}
+
+a:hover {
+  color: var(--text-link-hover);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font: inherit;
+}
+
+::selection {
+  background: var(--orange-100);
+  color: var(--navy-950);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding-left: var(--pad-x);
+  padding-right: var(--pad-x);
+}
+
+.label {
+  font: var(--type-label);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
+body:has([data-notice]) {
+  --notice-h: 41px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -80px;
+  z-index: 100;
+  padding: 12px 16px;
+  border-radius: var(--radius-2);
+  background: var(--navy-800);
+  color: var(--white);
+  font: 700 14px/1 var(--font-display);
+}
+
+.skip-link:focus {
+  top: 12px;
+  color: var(--white);
+}

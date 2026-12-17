@@ -1,0 +1,42 @@
+.page {
+  background: var(--white);
+}
+
+.inner {
+  display: grid;
+  gap: 20px;
+  justify-items: start;
+  min-height: 60vh;
+  align-content: center;
+  padding-top: var(--pad-y);
+  padding-bottom: var(--pad-y);
+}
+
+.code {
+  color: var(--text-accent);
+}
+
+.inner h1 {
+  font: var(--type-h1);
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+
+.inner p {
+  max-width: 52ch;
+  font: var(--type-body-l);
+  color: var(--concrete-700);
+}
+
+.inner p a {
+  font-weight: 700;
+  color: var(--text-strong);
+  white-space: nowrap;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 8px;
+}

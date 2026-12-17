@@ -1,0 +1,46 @@
+.faq {
+  scroll-margin-top: 96px;
+  background: var(--canvas-050);
+  border-top: 1px solid var(--line-hairline);
+  border-bottom: 1px solid var(--line-hairline);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  gap: 24px 80px;
+  padding-top: var(--pad-y);
+  padding-bottom: var(--pad-y);
+}
+
+.head {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+  justify-items: start;
+}
+
+.head h2 {
+  font: var(--type-h2);
+  letter-spacing: -0.02em;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font: 700 16px/1 var(--font-display);
+  color: var(--text-strong);
+  white-space: nowrap;
+}
+
+@media (max-width: 879px) {
+  .inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .head h2 {
+    font: var(--type-h2-s);
+  }
+}

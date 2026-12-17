@@ -1,0 +1,36 @@
+.wrap {
+  padding-bottom: var(--pad-y);
+}
+
+.strip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-top: 32px;
+  border-top: 1px solid var(--line-hairline);
+}
+
+.strip p {
+  max-width: 36ch;
+  font: var(--type-h3);
+  color: var(--text-strong);
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+@media (max-width: 879px) {
+  .buttons {
+    display: grid;
+    width: 100%;
+  }
+
+  .buttons > * {
+    width: 100%;
+  }
+}

@@ -1,0 +1,275 @@
+.label {
+  color: var(--text-accent);
+}
+
+.hero {
+  background: var(--white);
+}
+
+.heroInner {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 32px 80px;
+  align-items: center;
+  padding-top: var(--pad-y);
+  padding-bottom: var(--pad-y);
+}
+
+.portrait {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: var(--radius-3);
+  background: var(--navy-800);
+}
+
+.portrait img {
+  object-fit: cover;
+  object-position: 50% 26%;
+}
+
+.heroText {
+  display: grid;
+  gap: 20px;
+  justify-items: start;
+}
+
+.heroText h1 {
+  font: var(--type-h1);
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+
+.lead {
+  max-width: 40ch;
+  font: 600 19px/1.45 var(--font-display);
+  color: var(--text-strong);
+}
+
+.facts {
+  width: 100%;
+  max-width: 460px;
+  margin: 4px 0 0;
+  display: grid;
+  border-top: 1px solid var(--line-hairline);
+}
+
+.facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line-hairline);
+  font: var(--type-body-s);
+}
+
+.facts dt {
+  color: var(--concrete-700);
+}
+
+.facts dd {
+  margin: 0;
+  text-align: right;
+  font-weight: 600;
+  color: var(--text-strong);
+}
+
+.facts dd a {
+  color: var(--text-strong);
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 8px;
+}
+
+.approach {
+  background: var(--white);
+  border-top: 1px solid var(--line-hairline);
+}
+
+.path {
+  background: var(--canvas-050);
+  border-top: 1px solid var(--line-hairline);
+  border-bottom: 1px solid var(--line-hairline);
+}
+
+.twoCol {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  gap: 24px 80px;
+  padding-top: var(--pad-y);
+  padding-bottom: var(--pad-y);
+}
+
+.colHead {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+
+.colHead h2 {
+  font: var(--type-h2);
+  letter-spacing: -0.02em;
+}
+
+.prose {
+  display: grid;
+  gap: 24px;
+  max-width: 62ch;
+}
+
+.prose p {
+  font: var(--type-body-l);
+  color: var(--text-body);
+}
+
+.prose blockquote {
+  margin: 0;
+  font: var(--type-h2-s);
+  letter-spacing: -0.01em;
+  color: var(--text-strong);
+  text-wrap: balance;
+}
+
+.timeline {
+  display: grid;
+  max-width: 62ch;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-left: 2px solid var(--navy-800);
+}
+
+.timeline li {
+  position: relative;
+  display: grid;
+  gap: 6px;
+  padding: 0 0 32px 28px;
+}
+
+.timeline li:last-child {
+  padding-bottom: 0;
+}
+
+.timeline li::before {
+  content: '';
+  position: absolute;
+  left: -7px;
+  top: 3px;
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+  background: var(--navy-800);
+}
+
+.timeline li.current::before {
+  background: var(--orange-600);
+}
+
+.year {
+  color: var(--text-accent);
+}
+
+.stepTitle {
+  font: 700 19px/1.3 var(--font-display);
+  color: var(--text-strong);
+}
+
+.stepText {
+  font: var(--type-body-s);
+  color: var(--concrete-700);
+}
+
+.work {
+  background: var(--white);
+  padding-top: var(--pad-y);
+}
+
+.workHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.workHead h2 {
+  font: var(--type-h2);
+  letter-spacing: -0.02em;
+}
+
+.all {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font: 700 16px/1 var(--font-display);
+  color: var(--text-strong);
+  white-space: nowrap;
+}
+
+.stripWrap {
+  padding-top: clamp(24px, 4vw, 40px);
+}
+
+.strip {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.strip::-webkit-scrollbar {
+  display: none;
+}
+
+.stripItem {
+  position: relative;
+  flex: 1 0 min(78%, 360px);
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: var(--radius-3);
+  background: var(--navy-800);
+  scroll-snap-align: start;
+}
+
+.stripItem img {
+  object-fit: cover;
+}
+
+.ctaWrap {
+  background: var(--white);
+  padding-top: var(--pad-y);
+}
+
+@media (max-width: 879px) {
+  .heroInner,
+  .twoCol {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .portrait {
+    max-width: none;
+    aspect-ratio: 1 / 1;
+  }
+
+  .colHead h2,
+  .workHead h2 {
+    font: var(--type-h2-s);
+  }
+
+  .buttons {
+    display: grid;
+    width: 100%;
+  }
+
+  .buttons > * {
+    width: 100%;
+  }
+}

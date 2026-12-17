@@ -1,0 +1,166 @@
+.services {
+  background: var(--white);
+}
+
+.inner {
+  display: grid;
+  gap: 48px;
+  padding-top: var(--pad-y);
+  padding-bottom: var(--pad-y);
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 16px 40px;
+}
+
+.head h2 {
+  font: var(--type-h2);
+  letter-spacing: -0.025em;
+}
+
+.list {
+  display: grid;
+}
+
+.listHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--navy-800);
+}
+
+.listLabel {
+  color: var(--text-accent);
+}
+
+.listHead .priceCol {
+  color: var(--concrete-700);
+  white-space: nowrap;
+}
+
+.priceCol {
+  flex: 0 0 190px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  min-height: 72px;
+  border-bottom: 1px solid var(--line-default);
+  color: var(--text-strong);
+}
+
+.row:hover {
+  color: var(--orange-800);
+}
+
+.rowTall {
+  padding: 14px 0;
+}
+
+.name {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.icon {
+  color: var(--orange-700);
+}
+
+.title {
+  font: var(--type-h3);
+  letter-spacing: -0.02em;
+}
+
+.stack {
+  display: grid;
+  gap: 4px;
+}
+
+.sub {
+  font: var(--type-body-s);
+  color: var(--concrete-700);
+}
+
+.price {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  align-items: baseline;
+}
+
+.from {
+  font: 500 12px/1 var(--font-mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--concrete-700);
+}
+
+.amount {
+  font: var(--type-h3);
+  letter-spacing: -0.02em;
+  color: var(--text-strong);
+  white-space: nowrap;
+}
+
+.afterVisit {
+  font: 600 16px/1.2 var(--font-display);
+  color: var(--concrete-700);
+  white-space: nowrap;
+}
+
+.footButton {
+  display: none;
+}
+
+@media (max-width: 879px) {
+  .inner {
+    gap: 28px;
+  }
+
+  .head h2 {
+    font: var(--type-h2-s);
+    letter-spacing: -0.02em;
+  }
+
+  .headButton {
+    display: none;
+  }
+
+  .footButton {
+    display: inline-flex;
+  }
+
+  .priceCol {
+    flex-basis: 150px;
+  }
+
+  .price {
+    grid-template-columns: 34px minmax(0, 1fr);
+  }
+
+  .row {
+    min-height: 64px;
+  }
+
+  .name {
+    gap: 14px;
+  }
+
+  .icon {
+    width: 22px;
+    height: 22px;
+  }
+
+  .title {
+    font-size: 16px;
+  }
+}
