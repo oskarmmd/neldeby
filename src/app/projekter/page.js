@@ -10,8 +10,6 @@ export const metadata = {
   description: `Udført tømrerarbejde for private boligejere i ${site.area}: terrasser, carporte, beklædning, døre og gulve.`,
 };
 
-export const revalidate = 60;
-
 export default async function ProjekterPage() {
   const projects = await getProjekter();
 

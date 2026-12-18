@@ -10,7 +10,7 @@ export default function Faq({ items, link = { href: '/ydelser#faq', label: 'Fler
         <div className={styles.head}>
           <h2>Spørgsmål og svar</h2>
           {link && (
-            <Link href={link.href} className={styles.link}>
+            <Link href={link.href} className="arrow-link">
               {link.label}
               <Icon name="arrow-right" size={18} color="var(--orange-700)" />
             </Link>

@@ -41,15 +41,6 @@
   resize: vertical;
 }
 
-.invalid {
-  border-color: var(--error);
-}
-
-.error {
-  font: 600 14px/1.3 var(--font-display);
-  color: var(--error);
-}
-
 .hint {
   font: var(--type-body-s);
   color: var(--concrete-700);

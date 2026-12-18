@@ -104,7 +104,7 @@ export default function OmPage() {
       <section className={styles.work}>
         <div className={`container ${styles.workHead}`}>
           <h2>Udvalgt arbejde</h2>
-          <Link href="/projekter" className={styles.all}>
+          <Link href="/projekter" className="arrow-link">
             Se alle projekter
             <Icon name="arrow-right" size={18} color="var(--orange-700)" />
           </Link>

@@ -16,12 +16,6 @@
   color: var(--text-accent);
 }
 
-.inner h1 {
-  font: var(--type-h1);
-  letter-spacing: -0.01em;
-  text-transform: uppercase;
-}
-
 .inner p {
   max-width: 52ch;
   font: var(--type-body-l);

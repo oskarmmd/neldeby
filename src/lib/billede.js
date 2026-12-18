@@ -18,10 +18,6 @@ export async function shrink(file, max = 2000) {
   }
 }
 
-export function extension(blob) {
-  return { 'image/webp': 'webp', 'image/jpeg': 'jpg', 'image/png': 'png' }[blob.type] || 'jpg';
-}
-
 export function storagePath(url) {
   const marker = `/storage/v1/object/public/${BUCKET}/`;
   const i = url?.indexOf(marker) ?? -1;

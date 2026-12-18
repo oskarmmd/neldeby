@@ -20,12 +20,6 @@
   color: var(--text-accent);
 }
 
-.introText h1 {
-  font: var(--type-h1);
-  letter-spacing: -0.01em;
-  text-transform: uppercase;
-}
-
 .introText p {
   font: var(--type-body-l);
   color: var(--concrete-700);

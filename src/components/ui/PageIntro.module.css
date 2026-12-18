@@ -21,12 +21,6 @@
   color: var(--text-accent);
 }
 
-.text h1 {
-  font: var(--type-h1);
-  letter-spacing: -0.01em;
-  text-transform: uppercase;
-}
-
 .lead {
   display: grid;
   gap: 12px;

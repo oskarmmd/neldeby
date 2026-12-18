@@ -36,12 +36,6 @@
   justify-items: start;
 }
 
-.heroText h1 {
-  font: var(--type-h1);
-  letter-spacing: -0.01em;
-  text-transform: uppercase;
-}
-
 .lead {
   max-width: 40ch;
   font: 600 19px/1.45 var(--font-display);
@@ -201,16 +195,6 @@
 .workHead h2 {
   font: var(--type-h2);
   letter-spacing: -0.02em;
-}
-
-.all {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 44px;
-  font: 700 16px/1 var(--font-display);
-  color: var(--text-strong);
-  white-space: nowrap;
 }
 
 .stripWrap {

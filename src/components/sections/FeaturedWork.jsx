@@ -24,7 +24,7 @@ export default function FeaturedWork() {
           <h2>Udvalgt arbejde</h2>
           <p>Her kan du se eksempler på tidligere projekter og få inspiration til dit eget.</p>
         </div>
-        <Link href="/projekter" className={styles.all}>
+        <Link href="/projekter" className="arrow-link">
           Se alle projekter
           <Icon name="arrow-right" size={18} color="var(--orange-700)" />
         </Link>

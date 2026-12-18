@@ -28,16 +28,6 @@
   color: var(--concrete-700);
 }
 
-.all {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 44px;
-  font: 700 16px/1 var(--font-display);
-  color: var(--text-strong);
-  white-space: nowrap;
-}
-
 .grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));

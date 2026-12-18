@@ -1,9 +1,7 @@
 import styles from './Field.module.css';
 
-export default function Field({ id, label, required, hint, error, multiline, ...inputProps }) {
+export default function Field({ id, label, required, hint, multiline, ...inputProps }) {
   const hintId = hint ? `${id}-hint` : undefined;
-  const errorId = error ? `${id}-error` : undefined;
-  const describedBy = [errorId, hintId].filter(Boolean).join(' ') || undefined;
   const Control = multiline ? 'textarea' : 'input';
 
   return (
@@ -14,17 +12,11 @@ export default function Field({ id, label, required, hint, error, multiline, ...
       </label>
       <Control
         id={id}
-        className={`${styles.control} ${multiline ? styles.textarea : ''} ${error ? styles.invalid : ''}`}
-        aria-invalid={error ? true : undefined}
-        aria-describedby={describedBy}
+        className={`${styles.control} ${multiline ? styles.textarea : ''}`}
+        aria-describedby={hintId}
         required={required}
         {...inputProps}
       />
-      {error && (
-        <span id={errorId} className={styles.error}>
-          {error}
-        </span>
-      )}
       {hint && (
         <span id={hintId} className={styles.hint}>
           {hint}

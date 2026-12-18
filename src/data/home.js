@@ -1,3 +1,5 @@
+import { taskTypes, formatKr } from './kontakt';
+
 export const heroSlides = [
   { src: '/images/terrasse-trappe.webp', type: 'Terrasse', title: 'Hævet terrasse med trappe', place: 'Hørsholm' },
   { src: '/images/facade-beklaedning.webp', type: 'Beklædning', title: 'Facade med træbeklædning', place: 'Gentofte' },
@@ -11,10 +13,15 @@ export const steps = [
   { n: '04', title: 'Udførelse og aflevering', benefit: '1 kontakt', text: 'Den samme person hele vejen. Til sidst gennemgår vi arbejdet sammen.' },
 ];
 
+const fra = (id) => {
+  const t = taskTypes.find((t) => t.id === id);
+  return `${formatKr(t.price[0])} kr./${t.unit}`;
+};
+
 export const specialties = [
-  { href: '/ydelser#terrasser', icon: 'ruler', title: 'Terrasser og trædæk', price: '1.200 kr./m²' },
-  { href: '/ydelser#hegn', icon: 'fence', title: 'Hegn, carport og skur', price: '900 kr./m' },
-  { href: '/ydelser#beklaedning', icon: 'house', title: 'Udvendig beklædning', price: '800 kr./m²' },
+  { href: '/ydelser#terrasser', icon: 'ruler', title: 'Terrasser og trædæk', price: fra('terrasse') },
+  { href: '/ydelser#hegn', icon: 'fence', title: 'Hegn, carport og skur', price: fra('hegn') },
+  { href: '/ydelser#beklaedning', icon: 'house', title: 'Udvendig beklædning', price: fra('beklaedning') },
 ];
 
 export const otherWork = {

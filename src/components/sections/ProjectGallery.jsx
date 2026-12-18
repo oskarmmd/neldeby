@@ -54,9 +54,6 @@ export default function ProjectGallery({ projects = fallbackProjects }) {
     ? [
         ['Område', current.place],
         ['Kategori', current.type],
-        ['Materiale', current.material],
-        ['Omfang', current.size],
-        ['Varighed', current.duration],
       ].filter(([, v]) => v)
     : [];
 
@@ -125,9 +122,6 @@ export default function ProjectGallery({ projects = fallbackProjects }) {
       >
         {current && (
           <>
-            <button type="button" className={styles.closeFloating} onClick={() => setOpen(-1)} aria-label="Luk" autoFocus>
-              <Icon name="x" size={20} />
-            </button>
             <div className={styles.dialogMedia}>
               <Image src={current.src} alt={current.title} fill sizes="(max-width: 879px) 100vw, 60vw" className={styles.dialogImage} />
             </div>
@@ -136,7 +130,7 @@ export default function ProjectGallery({ projects = fallbackProjects }) {
                 <span className={`label ${styles.pos}`}>
                   {String(open + 1).padStart(2, '0')} / {String(list.length).padStart(2, '0')}
                 </span>
-                <button type="button" className={styles.closeText} onClick={() => setOpen(-1)}>
+                <button type="button" className={styles.closeText} onClick={() => setOpen(-1)} autoFocus>
                   Luk
                   <Icon name="x" size={18} />
                 </button>
