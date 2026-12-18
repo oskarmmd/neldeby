@@ -193,12 +193,12 @@
 .dialogMedia {
   position: relative;
   flex: 999 1 520px;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 4 / 3;
   background: var(--navy-800);
 }
 
 .dialogImage {
-  object-fit: contain;
+  object-fit: cover;
 }
 
 .dialogBody {
